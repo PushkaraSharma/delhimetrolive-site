@@ -1,0 +1,18 @@
+# Delhi Metro Live
+
+> Free, ad-free iPhone and Android app for the Delhi NCR metro, by IndieRoots (India). It alerts riders one stop before their change or exit, even underground and offline, shows the trip live on the lock screen, speaks "Next station" calls in English or Hindi, and plans door-to-door routes with exact fares. Not affiliated with DMRC, NMRC or Rapid Metro.
+
+## Key facts
+- Lines: every Delhi Metro (DMRC) line, Airport Express, Noida Aqua Line (NMRC), Rapid Metro Gurugram.
+- Works without internet: map, routes, fares and trip tracking run on the phone.
+- Underground tracking: timetable plus the phone's air pressure sensor; GPS above ground; one-tap station correction.
+- Languages: English and Hindi (station names, search including old names such as HUDA City Centre).
+- Price: free, no ads, no sign-in.
+- Availability: coming to the App Store and Google Play in early 2027.
+- Contact: indierootsapps@gmail.com
+
+## Pages
+- [Home](https://delhimetrolive.indieroots.in/)
+- [Privacy Policy](https://delhimetrolive.indieroots.in/privacy.html)
+- [Terms of Use](https://delhimetrolive.indieroots.in/terms.html)
+- [IndieRoots](https://indieroots.in/)
